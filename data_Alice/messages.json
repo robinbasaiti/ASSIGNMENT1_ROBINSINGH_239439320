@@ -1,8 +1,0 @@
-[
-  {
-    "direction": "sent",
-    "peer": "Bob",
-    "ciphertext": "WLeqXW4xKQ==",
-    "plaintext": "Hi Bob!"
-  }
-]
